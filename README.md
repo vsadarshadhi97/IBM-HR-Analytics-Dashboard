@@ -25,8 +25,7 @@ This project presents an interactive HR Analytics Dashboard built in Power BI us
 - Attrition by Job Role
 - Attrition by Education
 - Attrition by Years at Company
-- Department Filter
-- Matrix Table
+- Employee Attrition by Job Role and Job Satisfaction
 
 ## Tools Used
 

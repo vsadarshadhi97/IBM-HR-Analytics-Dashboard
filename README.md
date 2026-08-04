@@ -61,7 +61,7 @@ The dashboard enables HR teams to:
 - Attrition by Job Role
 - Attrition by Education
 - Attrition by Years at Company
-- Department Filters
+- Employee Attrition by Job Role and Job Satisfaction
 - Interactive Matrix Table
 - KPI Cards
 
@@ -82,7 +82,6 @@ The dashboard enables HR teams to:
 
 - Power BI Desktop
 - Power Query
-- DAX
 - Data Modeling
 - Microsoft Excel
 
@@ -126,9 +125,8 @@ IBM-HR-Analytics-Dashboard
 
 GitHub: https://github.com/vsadarshadhi97
 
-LinkedIn: *[Add your LinkedIn profile link](https://www.linkedin.com/in/adarshvipinsreejakumari/)*
+LinkedIn: *(https://www.linkedin.com/in/adarshvipinsreejakumari/)*
 
-Email: *Add your email address*
 
 ---
 

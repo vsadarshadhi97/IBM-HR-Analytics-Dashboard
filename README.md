@@ -1,29 +1,29 @@
-# 📊 IBM HR Analytics Dashboard
+#  IBM HR Analytics Dashboard
 
-## 📌 Project Overview
+##  Project Overview
 
 This Power BI dashboard analyzes employee attrition using the IBM HR Analytics dataset. It helps HR teams understand employee turnover trends based on age, gender, salary, education, job role, and years at the company.
 
 ---
 
-## 🖼 Dashboard Preview
+##  Dashboard Preview
 
 ![Dashboard](Dashboard.png)
 
 ---
 
-## 📈 Key Performance Indicators (KPIs)
+##  Key Performance Indicators (KPIs)
 
-- 👥 Total Employees: 1470
-- 🚪 Attrition: 237
-- 📉 Attrition Rate: 16.1%
-- 🎂 Average Age: 37
-- 💰 Average Salary: 6.5K
-- 🏢 Average Years at Company: 7
+-  Total Employees: 1470
+-  Attrition: 237
+-  Attrition Rate: 16.1%
+-  Average Age: 37
+-  Average Salary: 6.5K
+-  Average Years at Company: 7
 
 ---
 
-## 📊 Dashboard Features
+##  Dashboard Features
 
 - Attrition by Age
 - Attrition by Gender
@@ -35,7 +35,7 @@ This Power BI dashboard analyzes employee attrition using the IBM HR Analytics d
 
 ---
 
-## 🛠 Tools Used
+##  Tools Used
 
 - Power BI Desktop
 - Power Query
@@ -43,7 +43,7 @@ This Power BI dashboard analyzes employee attrition using the IBM HR Analytics d
 
 ---
 
-## 💡 Business Insights
+##  Business Insights
 
 - Employees aged **26–35** have the highest attrition.
 - Most employees leaving earn **less than 5K**.
@@ -53,7 +53,7 @@ This Power BI dashboard analyzes employee attrition using the IBM HR Analytics d
 
 ---
 
-## 📁 Files Included
+##  Files Included
 
 - IBM_HR_Analytics.pbix
 - HR_Analytics.csv
